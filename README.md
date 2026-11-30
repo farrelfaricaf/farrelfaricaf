@@ -1,101 +1,138 @@
 <p align="center">
-  <img src="https://github.com/farrelfaricaf/assets-banner/blob/bedc1a5786c7af8caf3d59c14861c10add973c25/cover-banner.png" alt="Welcome to Farrel's Creative Hub!" width="850"/>
-  </p>
+  <img src="https://github.com/farrelfaricaf/assets-banner/blob/bedc1a5786c7af8caf3d59c14861c10add973c25/cover-banner.png?raw=true" alt="Welcome to Farrel's Creative Hub!" width="850"/>
+</p>
 
-## Hey there, I'm Farrel Farica Firjaturazza! 👋 <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="30px"> I'm an **Information Systems Explorer** from **Universitas Negeri Surabaya**, currently navigating the fascinating landscapes where **Data tells stories 📊, Design creates experiences 🎨, and Machines learn to think 🧠.**
-
-My quest? To bridge the gap between raw data and human understanding, crafting solutions that are not just functional, but also insightful and delightful to interact with. I thrive in dynamic environments, juggling multiple projects, and believe that great results come from a blend of analytical rigor and creative flair.
-
----
-
-### 🚀 My Current Coordinates & Trajectory
-
-* 📍 **Home Base:** Sidoarjo, Indonesia
-* 🎓 **Mission Control:** Information Systems @ Universitas Negeri Surabaya
-* 🧭 **Current Expedition:** Mastering the arts of **UI/UX Design** and delving deeper into the universe of **Data Science**.
-* 🔭 **Next Frontier:** Charting a course into **Digital Marketing** to understand how great products reach and resonate with their audience.
+<h2 align="center">Hey there, I'm Farrel Farica Firjaturazza! 👋</h2>
 
 <p align="center">
-  ✨ <<i>--- Turning Ideas into Impact ---</i>> ✨
+  <b>Information Systems Student @ Universitas Negeri Surabaya</b><br>
+  <i>Navigating the intersection where <b>Data tells stories 📊</b>, <b>Design crafts human experiences 🎨</b>, and <b>Intelligent systems create impact 🧠</b>.</i>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/farrel-farica-firjaturazza/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:farrelfaricafirjaturazza@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://instagram.com/farrelkenzie8"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
 ---
 
-### 🛠️ My Explorer's Toolkit (Skills & Technologies)
+### 🚀 About Me & Mission Trajectory
 
-I'm equipped with a versatile set of tools to tackle challenges in data and design:
-
-* **Data Cartography & Analysis:**
-    * `Python`: My trusty multi-tool for scripting and data manipulation.
-    * `IBM SPSS Statistics`: For in-depth statistical exploration.
-    * `Excel`: The classic map for quick data navigation and visualization.
-    * `Tableau`: Crafting interactive and insightful data dashboards.
-* **Design & Prototyping:**
-    * `Figma`: My digital canvas for weaving user interfaces and experiences.
-    * `Adobe Illustrator`: For creating sharp vector graphics and design assets.
-* **The Spark of Intelligence:**
-    * `Machine Learning/AI Concepts`: Understanding the foundations to build smarter solutions.
+* 📍 **Home Base:** Sidoarjo, East Java, Indonesia
+* 🎓 **Education:** Information Systems, Universitas Negeri Surabaya (UNESA)
+* 🧠 **Core Interests:** Data Science & Machine Learning, Database Architecture, and Human-Centered UI/UX Design.
+* 🏆 **Recent Highlight:** National Competitor at **Satria Data (Puspresnas)** — Engineered high-performing predictive models on 1GB+ visual datasets (~96-97% test accuracy).
+* 🎯 **Current Quest:** Building scalable, data-driven applications that turn raw numbers into actionable, beautiful interfaces.
 
 ---
 
-### 💡 Let's Talk About... (Things I'm Passionate About)
+### 🛠️ The Explorer's Tech Stack
 
-I'm always excited to discuss and brainstorm on:
-* **UI/UX Design:** Crafting intuitive flows, engaging interfaces, and solving user problems through design.
-* **The Art & Science of Design:** From foundational principles to the latest trends.
-* (And I'm always eager to learn from others too!)
+<p align="left">
+  <b>Data Science & Machine Learning:</b><br/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SPSS-ED1C24?style=flat-square&logo=ibm&logoColor=white"/>
+</p>
+
+<p align="left">
+  <b>Databases & Backend:</b><br/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+</p>
+
+<p align="left">
+  <b>Mobile & Frontend Development:</b><br/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+</p>
+
+<p align="left">
+  <b>UI/UX Design & Prototyping:</b><br/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat-square&logo=adobe-illustrator&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
 
 ---
 
-### 🤝 Join My Adventure! (Collaboration & Contact)
+### 🌟 Featured Projects & Case Studies
 
-I'm on the lookout for exciting **Data Science quests** and **UI/UX design expeditions**. Whether it's a team project, a design competition, or just an idea waiting to be explored, I'm ready to collaborate!
-
-* 🔗 **Connect with me on LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-farrel--farica--firjaturazza-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farrel-farica-firjaturazza/)
-* 📸 **Follow my visual journey on Instagram:** [![Instagram](https://img.shields.io/badge/Instagram-farrelkenzie8-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/farrelkenzie8/)
-* 📧 **Send a signal (Email):** [![Email](https://img.shields.io/badge/Email-farrelfaricafirjaturazza@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:farrelfaricafirjaturazza@gmail.com)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🌫️ Air Quality Intelligence System</h3>
+      <p align="center">
+        <b>Machine Learning & Dynamic Web System</b><br/>
+        <i>CRISP-DM • Random Forest • K-Means Clustering • Streamlit</i>
+      </p>
+      <p>Sistem informasi cerdas berbasis web untuk mendeteksi risiko polusi udara secara dinamis, mengintegrasikan klasifikasi terawasi dan klasterisasi pola kualitas udara dengan model interaktif langsung.</p>
+      <p align="center">
+        <a href="https://kualitas-udara-kelompok-14kdd1.streamlit.app"><b>🚀 Live Demo</b></a> | 
+        <a href="https://github.com/farrelfaricaf/air-quality-intelligence-system"><b>💻 Source Code</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📱 FindIT Campus</h3>
+      <p align="center">
+        <b>Mobile Lost & Found Platform</b><br/>
+        <i>Flutter • Firebase Auth • Cloud Firestore • Firebase Storage</i>
+      </p>
+      <p>Aplikasi mobile lintas platform untuk membantu mahasiswa dan civitas akademika UNESA melaporkan dan menemukan barang hilang secara real-time yang terhubung langsung via WhatsApp.</p>
+      <p align="center">
+        <a href="https://github.com/MariaElvarettaCempaka/FindIT-Campus"><b>💻 Source Code</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏢 Enterprise Payroll Database</h3>
+      <p align="center">
+        <b>Schema Normalization & Performance Benchmark</b><br/>
+        <i>PostgreSQL • 3NF • 15 Nested Queries • Latency Profiling</i>
+      </p>
+      <p>Perancangan basis data relasional sistem penggajian karyawan skala enterprise dengan pengujian performa kueri kompleks bersarang pada dataset uji hingga 10.000+ baris data.</p>
+      <p align="center">
+        <a href="https://github.com/farrelfaricaf/payroll-system-database"><b>💻 Source Code</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">💬 COVID-19 Sentiment & Topic Modeling</h3>
+      <p align="center">
+        <b>Natural Language Processing & Opinion Mining</b><br/>
+        <i>Python • NLTK/Sastrawi • Latent Dirichlet Allocation (LDA)</i>
+      </p>
+      <p>Analisis sentimen dan pemodelan topik tak terawasi (LDA) untuk mengekstraksi tema perbincangan utama dan kecenderungan opini masyarakat terhadap penanganan pandemi.</p>
+      <p align="center">
+        <a href="https://github.com/farrelfaricaf/covid19-sentiment-topic-modeling"><b>💻 Source Code</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🌟 My Hall of Fame (Featured Projects)
+### 📈 GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com/farrelfaricaf/payroll-system-database" target="_blank">
-    <img src="https://github.com/farrelfaricaf/payroll-system-database/blob/main/PDM_Payroll.jpg?raw=true" alt="Payroll System Database Diagram" width="750"/>
-  </a>
-  <br>
-  <br>
-  <b>Payroll System Database (UTS Project)</b>
-  <br>
-  <i>Project database (UTS) for payroll systems. Focus on normalization, 15 nested queries, and query performance testing on large datasets (10, 100, 1k, 10k rows) using PostgreSQL.</i>
-  <br>
-  </p>
-
-<p align="center">
-  <a href="https://github.com/farrelfaricaf/project-greenray" target="_blank">
-    <img src="https://raw.githubusercontent.com/farrelfaricaf/project-greenray/main/img/preview.png" alt="Project Greenray Website" width="750"/>
-  </a>
-  <br>
-  <br>
-  <b>Project Greenray - Website Jasa Panel Surya (UTS/UAS Project)</b>
-  <br>
-  <i>The GreenRay project is a user interface (UI/UX) implementation for a company providing Solar Power Plant (SPP) solutions in Indonesia. The main focus of this project is to provide in-depth information about SPP services and offer interactive tools to attract prospects.</i>
-  <br>
-  </p>
-
----
-
-### 📈 My GitHub Constellation
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=farrelfaricaf&show_icons=true&theme=dracula&rank_icon=github&count_private=true&hide_border=true" alt="farrelfaricaf's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=farrelfaricaf&show_icons=true&theme=dracula&rank_icon=github&count_private=true&hide_border=true" alt="Farrel's GitHub Stats" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farrelfaricaf&layout=compact&theme=dracula&hide_border=true" alt="farrelfaricaf's Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farrelfaricaf&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=farrelfaricaf&label=Profile%20Explorers&color=blueviolet&style=flat-square" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=farrelfaricaf&label=Profile%20Views&color=blueviolet&style=flat-square" alt="profile views" />
 </p>
 
 ---
+
 <p align="center">
-  <i>"The best way to predict the future is to create it." - Let's create something awesome!</i>
+  <i>"The best way to predict the future is to create it." — Let's connect and build something awesome together!</i>
 </p>
